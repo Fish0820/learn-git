@@ -22,14 +22,14 @@ learn-git/
 
 ## 闯关进度表（建议 7～10 天，每天 1 小时）
 
-| 进度 | 关卡 | 核心目标 | 预计耗时 | 手册 |
-| --- | --- | --- | --- | --- |
-| [ ] | 第 1 关 | 理解四区域模型，熟练 `add / commit / diff / .gitignore` | 第 1～2 天 | [01-basics.md](guide/01-basics.md) |
-| [ ] | 第 2 关 | 分支切换、解决合并冲突、`stash` 临时插队 | 第 3～4 天 | [02-branches-and-conflicts.md](guide/02-branches-and-conflicts.md) |
-| [ ] | 第 3 关 | 模拟同事抢先 push、`fetch/pull`、完整 GitHub PR 流程 | 第 5～6 天 | [03-remote-and-pr.md](guide/03-remote-and-pr.md) |
-| [ ] | 第 4 关 | `amend`、`rebase -i` 合并碎提交、`cherry-pick` | 第 7 天 | [04-history-and-rebase.md](guide/04-history-and-rebase.md) |
-| [ ] | 第 5 关 | `restore / reset / revert` 区分、`reflog` 救命与大考 | 第 8～10 天 | [05-undo-and-rescue.md](guide/05-undo-and-rescue.md) |
-| — | 随身查 | 工作中随时查阅的高频命令与 Commit 规范 | 长期使用 | [cheatsheet.md](guide/cheatsheet.md) |
+| 进度    | 关卡    | 核心目标                                          | 预计耗时     | 手册                                                                 |
+| ----- | ----- | --------------------------------------------- | -------- | ------------------------------------------------------------------ |
+| \[x\] | 第 1 关 | 理解四区域模型，熟练 `add / commit / diff / .gitignore` | 第 1～2 天  | [01-basics.md](guide/01-basics.md)                                 |
+| \[ \] | 第 2 关 | 分支切换、解决合并冲突、`stash` 临时插队                      | 第 3～4 天  | [02-branches-and-conflicts.md](guide/02-branches-and-conflicts.md) |
+| \[ \] | 第 3 关 | 模拟同事抢先 push、`fetch/pull`、完整 GitHub PR 流程      | 第 5～6 天  | [03-remote-and-pr.md](guide/03-remote-and-pr.md)                   |
+| \[ \] | 第 4 关 | `amend`、`rebase -i` 合并碎提交、`cherry-pick`       | 第 7 天    | [04-history-and-rebase.md](guide/04-history-and-rebase.md)         |
+| \[ \] | 第 5 关 | `restore / reset / revert` 区分、`reflog` 救命与大考  | 第 8～10 天 | [05-undo-and-rescue.md](guide/05-undo-and-rescue.md)               |
+| —     | 随身查   | 工作中随时查阅的高频命令与 Commit 规范                       | 长期使用     | [cheatsheet.md](guide/cheatsheet.md)                               |
 
 ## 怎么配合学习最有效？
 
