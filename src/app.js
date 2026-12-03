@@ -33,3 +33,6 @@ function getSummary() {
   const doneCount = tasks.filter((task) => task.done).length;
   return `${APP_TITLE}：共 ${tasks.length} 项任务，已完成 ${doneCount} 项`;
 }
+function getWelcomeMessage(userName){
+	return '欢迎 ${userName} 使用 ${APP_TITLE}!';
+}
