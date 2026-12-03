@@ -141,8 +141,8 @@
 ## 关底验收清单
 
 完成第 1 关后，执行 `git status` 和 `git log --oneline -n 6` 自检：
-- [ ] `git status` 显示工作区完全干净（`nothing to commit, working tree clean`）
-- [ ] 根目录存在 `debug.log` 和 `.env`（或任意 `.log` 测试文件），但它们**没有**被提交进历史，也不会出现在 `git status` 里
-- [ ] `git log --oneline` 新增了至少 4 条语义清晰的提交（改配置、改 `app.js`、改 `changelog.md`、加 `.gitignore`）
+- [x] `git status` 显示工作区完全干净（`nothing to commit, working tree clean`）
+- [x] 根目录存在 `debug.log` 和 `.env`（或任意 `.log` 测试文件），但它们**没有**被提交进历史，也不会出现在 `git status` 里
+- [x] `git log --oneline` 新增了至少 4 条语义清晰的提交（改配置、改 `app.js`、改 `changelog.md`、加 `.gitignore`）
 
 👉 做完后，在对话里发送 **“检查第 1 关”**，我会帮你检查提交记录是否达标；接着可以进入第 2 关：[02-branches-and-conflicts.md](02-branches-and-conflicts.md)。

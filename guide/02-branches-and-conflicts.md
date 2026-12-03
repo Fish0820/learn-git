@@ -155,9 +155,9 @@ git log --oneline --graph --all -n 15
 
 ## 关底验收清单
 
-- [ ] 至少经历过一次 Fast-Forward 合并和一次真实冲突解决
-- [ ] 使用过 `git stash push`、`git stash list` 和 `git stash pop`
-- [ ] 执行 `git branch -a` 时，只剩 `master`（临时功能分支都已合并并清理），且 `git status` 干净
-- [ ] `src/config.json` 仍然是合法的 JSON 格式
+- [x] 至少经历过一次 Fast-Forward 合并和一次真实冲突解决
+- [x] 使用过 `git stash push`、`git stash list` 和 `git stash pop`
+- [x] 执行 `git branch -a` 时，只剩 `master`（临时功能分支都已合并并清理），且 `git status` 干净
+- [x] `src/config.json` 仍然是合法的 JSON 格式
 
 👉 做完后，在对话里发送 **“检查第 2 关”** 让我验收；接着进入第 3 关：[03-remote-and-pr.md](03-remote-and-pr.md)。
