@@ -5,7 +5,8 @@ const APP_TITLE = "TeamTaskMini 任务看板";
 // 模拟任务列表
 const tasks = [
   { id: 1, title: "熟悉 Git 四区域模型", done: false },
-  { id: 2, title: "完成第一次独立分支合并", done: false }
+  { id: 2, title: "完成第一次独立分支合并", done: false },
+  { id: 3, title: "练习拆分独立提交", done: false}
 ];
 
 // 新增任务
