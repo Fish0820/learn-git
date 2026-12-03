@@ -1,0 +1,8 @@
+{
+  "appName": "TeamTaskMini",
+  "version": "0.1.0",
+  "owner": "new-hire",
+  "maxTasks": 10,
+  "theme": "light",
+  "debug": false
+}
