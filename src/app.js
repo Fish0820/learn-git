@@ -35,4 +35,4 @@ function getSummary() {
 }
 function getWelcomeMessage(userName){
 	return '欢迎 ${userName} 使用 ${APP_TITLE}!';
-}
+}//TODO: 搜索任务功能进行中1234
