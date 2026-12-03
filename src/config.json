@@ -2,7 +2,7 @@
   "appName": "TeamTaskMini",
   "version": "0.1.0",
   "owner": "6n78",
-  "maxTasks": 10,
+  "maxTasks": 20,
   "theme": "dark",
   "debug": false
 }
