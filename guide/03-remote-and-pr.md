@@ -146,8 +146,8 @@ Remove-Item -Recurse -Force ..\learn-git-lab
 
 ## 关底验收清单
 
-- [ ] 完整跑通 Part A：亲眼见过 `push` 被拒的报错，并用 `git fetch` + `git pull --rebase`（含解冲突）成功推送
-- [ ] 清楚说出 `git fetch` 与 `git pull` 的区别
-- [ ] （若做了 Part B）已经在 GitHub 完成至少 1 次从开分支推远端 → 提 PR → 合并 → 本地 `pull` + `fetch --prune` 清理的全流程
+- [x] 完整跑通 Part A：亲眼见过 `push` 被拒的报错，并用 `git fetch` + `git pull --rebase`（含解冲突）成功推送
+- [x] 清楚说出 `git fetch` 与 `git pull` 的区别
+- [x] （若做了 Part B）已经在 GitHub 完成至少 1 次从开分支推远端 → 提 PR → 合并 → 本地 `pull` + `fetch --prune` 清理的全流程
 
 👉 做完后，发送 **“检查第 3 关”** 让我检查；接着进入第 4 关：[04-history-and-rebase.md](04-history-and-rebase.md)。
